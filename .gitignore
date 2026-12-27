@@ -1,0 +1,22 @@
+# Allowlist: everything is ignored unless listed here, so ROMs, extracted game
+# data and proprietary compilers cannot be committed by accident.
+/*
+!/.gitignore
+!/README.md
+!/config/
+!/docs/
+!/tools/
+/tools/*
+!/tools/*.py
+# Never allowed, even inside the directories above
+*.nds
+*.srl
+*.gba
+*.sav
+*.zip
+*.7z
+*.exe
+*.dll
+*.bin
+*.o
+__pycache__/
